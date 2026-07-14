@@ -1,0 +1,16 @@
+{
+  "name": "battlehub-root",
+  "version": "1.0.0",
+  "description": "BattleHub Esports Tournament Management System Root",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "backend-dev": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently \"npm run backend-dev\" \"npm run frontend\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
